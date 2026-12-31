@@ -1,0 +1,6 @@
+*
+!devops-task-board
+!v1
+**/__pycache__
+**/*.pyc
+**/.env

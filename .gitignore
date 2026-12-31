@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate*
+*.tfvars
+!*.tfvars.example
+backend.hcl
+*.tfplan
+tfplan
+__pycache__/
+*.pyc
+.env
+k8s/examples/secret.yaml

@@ -1,0 +1,21 @@
+# Task 3.1 only: the in-memory v1 image with two replicas.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: task-board-v1
+  namespace: default
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: task-board-v1
+  template:
+    metadata:
+      labels:
+        app: task-board-v1
+    spec:
+      containers:
+        - name: app
+          image: REPLACE_IMAGE_V1
+          ports:
+            - containerPort: 8080

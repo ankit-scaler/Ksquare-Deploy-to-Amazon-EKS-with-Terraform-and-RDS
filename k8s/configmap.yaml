@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: task-board-config
+  namespace: task-board
+data:
+  DB_HOST: REPLACE_DB_HOST # filled by scripts/deploy.sh
+  DB_PORT: "5432"
+  DB_NAME: taskboard
+  DB_SSLMODE: require
